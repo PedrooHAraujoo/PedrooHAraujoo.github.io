@@ -53,6 +53,6 @@ export function personJsonLd(lang: Lang) {
     address: { "@type": "PostalAddress", addressLocality: "Aracaju", addressRegion: "SE", addressCountry: "BR" },
     alumniOf: { "@type": "CollegeOrUniversity", name: "Universidade Tiradentes" },
     sameAs: [profile.linkedin, profile.github],
-    knowsAbout: ["TypeScript", "React", "Next.js", "Node.js", "Python", "PostgreSQL", "Supabase"],
+    knowsAbout: ["Customer Experience", "Customer Success", "Onboarding", "TypeScript", "React", "Next.js", "Node.js", "Python", "PostgreSQL", "Supabase"],
   };
 }

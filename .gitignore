@@ -46,3 +46,6 @@ next-env.d.ts
 
 # rascunhos e notas pessoais do LinkedIn (ficam só na máquina)
 /linkedin/
+
+# versões do currículo para outros cargos (ficam só na máquina)
+/curriculos/

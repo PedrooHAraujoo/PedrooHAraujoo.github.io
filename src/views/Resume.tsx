@@ -28,7 +28,7 @@ export function Resume({ lang }: { lang: Lang }) {
         <header>
           <h1>{profile.name}</h1>
           <p className="cv-role">
-            {t(profile.role, lang)} · TypeScript · React · Next.js · Node.js · Python · PostgreSQL
+            {t(profile.role, lang)} · TypeScript · Next.js · Python · n8n
           </p>
           <p className="cv-meta" style={{ marginTop: "4pt" }}>
             {t(profile.location, lang)} · {profile.phone} · <a href={`mailto:${profile.email}`}>{profile.email}</a>
@@ -53,7 +53,8 @@ export function Resume({ lang }: { lang: Lang }) {
           <h2>{s.cvSkills}</h2>
           {cvSkills.map((g) => (
             <p key={g.label.pt}>
-              <strong>{t(g.label, lang)}:</strong> {lang === "en" ? g.items.replace(" e ", " and ").replace("migrações SQL", "SQL migrations") : g.items}
+              <strong>{t(g.label, lang)}:</strong>{" "}
+              {lang === "en" ? (g.en ?? g.items.replace(" e ", " and ").replace("migrações SQL", "SQL migrations")) : g.items}
             </p>
           ))}
         </section>

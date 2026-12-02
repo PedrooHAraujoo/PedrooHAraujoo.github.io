@@ -4,13 +4,22 @@ import type { L, Lang } from "./profile";
 // história completa; o PDF precisa caber em uma folha e ser lido em segundos.
 
 export const cvSummary: L = {
-  pt: "Desenvolvedor Full Stack, bacharel em Ciência da Computação (UNIT, 2026). Construo aplicações web de ponta a ponta com TypeScript, React, Next.js e Node.js, Python no back-end e PostgreSQL (Supabase). Em 2026 levei à produção uma loja virtual completa para uma marca dos EUA (Stripe, frete, estoque e painel administrativo), além de um painel de telemetria de frota e sites de clientes.",
-  en: "Full Stack Developer with a B.Sc. in Computer Science (UNIT, 2026). I build web applications end to end with TypeScript, React, Next.js and Node.js, Python on the back end and PostgreSQL (Supabase). In 2026 I shipped a complete online store for a US brand (Stripe, shipping, inventory and admin panel), plus a fleet telemetry dashboard and client websites.",
+  pt: "Profissional de Customer Experience e desenvolvedor full stack, bacharel em Ciência da Computação (UNIT, 2026). Na JetSales, acompanho os clientes de um SaaS em todo o ciclo de vida, com NPS, CSAT e SLA. Pela Araújo Software, publiquei em 2026 uma loja virtual completa para uma marca dos EUA, em Next.js e PostgreSQL.",
+  en: "Customer Experience professional and full stack developer with a B.Sc. in Computer Science (UNIT, 2026). At JetSales, I follow customers of a SaaS platform through their whole lifecycle, tracking NPS, CSAT and SLA. Through Araújo Software, I shipped in 2026 a complete online store for a US brand, with TypeScript, Next.js and PostgreSQL.",
 };
 
-export const cvSkills: { label: L; items: string }[] = [
-  { label: { pt: "Linguagens", en: "Languages" }, items: "TypeScript, JavaScript, Python, SQL" },
-  { label: { pt: "Front-end", en: "Front end" }, items: "React, Next.js (App Router), Tailwind CSS, HTML, CSS" },
+// Cada linha precisa caber em uma linha do PDF: o currículo é de uma página.
+// `en` só é preciso quando a lista não é a mesma nos dois idiomas.
+export const cvSkills: { label: L; items: string; en?: string }[] = [
+  {
+    label: { pt: "Customer Experience", en: "Customer Experience" },
+    items: "onboarding, Customer Success, NPS, CSAT, SLA, agentes de IA e chatbots",
+    en: "onboarding, Customer Success, NPS, CSAT, SLA, AI agents and chatbots",
+  },
+  {
+    label: { pt: "Linguagens e front-end", en: "Languages and front end" },
+    items: "TypeScript, JavaScript, Python, SQL, React, Next.js (App Router), Tailwind CSS",
+  },
   {
     label: { pt: "Back-end", en: "Back end" },
     items: "Node.js, Next.js Route Handlers e Server Actions, Flask, SQLAlchemy, APIs REST, JWT, webhooks",
@@ -25,7 +34,7 @@ export const cvSkills: { label: L; items: string }[] = [
   },
   {
     label: { pt: "Qualidade e ferramentas", en: "Quality and tooling" },
-    items: "Vitest, Playwright, pytest, axe-core (WCAG), Git, GitHub, GitFlow, Vercel, Claude Code, Scrum",
+    items: "Vitest, Playwright, pytest, axe-core (WCAG), Git, GitHub, Claude Code, Scrum",
   },
 ];
 
@@ -37,7 +46,6 @@ export const cvBullets: Record<string, Record<Lang, string[]>> = {
       "Automatizei a verificação com 18 scripts (Playwright e axe-core): zero violações WCAG 2.1 AA em 17 rotas.",
       "Corrigi a reconstrução de trajeto por GPS de um painel de frota (React, Supabase): o erro frente ao hodômetro caiu de 19,7% para 3,6%, com 83 testes em Vitest.",
       "Construo uma plataforma de gestão de imóveis (PWA, 3 idiomas) com 68 tabelas sob RLS e regras de negócio em funções e gatilhos do PostgreSQL.",
-      "Publiquei jucaramelo.com.br e elevei o desempenho no Lighthouse móvel de 72 para 90.",
     ],
     en: [
       "Built and shipped, as sole developer, the Ambiance AirScents online store (USA) with Next.js 16, TypeScript, Supabase/PostgreSQL and Stripe, including USPS and FedEx rates, inventory and an admin panel.",
@@ -45,12 +53,17 @@ export const cvBullets: Record<string, Record<Lang, string[]>> = {
       "Automated verification with 18 scripts (Playwright and axe-core): zero WCAG 2.1 AA violations across 17 routes.",
       "Fixed GPS route reconstruction for a fleet dashboard (React, Supabase): error against the odometer dropped from 19.7% to 3.6%, with 83 Vitest tests.",
       "Building a property management platform (PWA, 3 languages) with 68 tables under RLS and business rules in PostgreSQL functions and triggers.",
-      "Shipped jucaramelo.com.br and raised mobile Lighthouse performance from 72 to 90.",
     ],
   },
   "JetSales Brasil": {
-    pt: ["Promovido de Assistente de Onboarding em maio de 2026. Acompanho clientes de uma plataforma SaaS da implantação ao fim do ciclo de vida e conduzo calls de consultoria para aumentar a conversão nos processos deles."],
-    en: ["Promoted from Onboarding Assistant in May 2026. I follow customers of a SaaS platform from onboarding to the end of their lifecycle and run consulting calls to increase conversion in their processes."],
+    pt: [
+      "Promovido de Assistente de Onboarding em maio de 2026. Acompanho clientes de uma plataforma SaaS da implantação ao fim do ciclo de vida e conduzo calls de consultoria para aumentar a conversão deles.",
+      "Acompanho NPS, CSAT e SLA e configuro agentes de IA e chatbots de atendimento para os clientes.",
+    ],
+    en: [
+      "Promoted from Onboarding Assistant in May 2026. I follow customers of a SaaS platform from onboarding to the end of their lifecycle and run consulting calls to increase conversion in their processes.",
+      "I track NPS, CSAT and SLA and set up AI agents and customer service chatbots for customers.",
+    ],
   },
   "Cohab Premium Imobiliária": {
     pt: [

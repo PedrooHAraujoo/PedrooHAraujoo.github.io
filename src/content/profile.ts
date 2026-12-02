@@ -11,7 +11,7 @@ export const profile = {
   name: "Pedro Henrique Araújo Souza",
   shortName: "Pedro Araújo",
   initials: "PA",
-  role: { pt: "Desenvolvedor Full Stack", en: "Full Stack Developer" } as L,
+  role: { pt: "Customer Experience e Desenvolvedor Full Stack", en: "Customer Experience and Full Stack Developer" } as L,
   location: { pt: "Aracaju, SE · Brasil", en: "Aracaju, Brazil" } as L,
   availability: {
     pt: "Aberto a oportunidades · remoto ou Aracaju/SE",
@@ -26,26 +26,27 @@ export const profile = {
   githubLabel: "github.com/PedrooHAraujoo",
 
   headline: {
-    pt: "Desenvolvedor Full Stack | TypeScript · React · Next.js · Node.js · Python | PostgreSQL · Supabase",
-    en: "Full Stack Developer | TypeScript · React · Next.js · Node.js · Python | PostgreSQL · Supabase",
+    pt: "Customer Experience e Desenvolvedor Full Stack | Agentes de IA · Onboarding · Customer Success | TypeScript · React · Next.js · Python · n8n",
+    en: "Customer Experience and Full Stack Developer | AI Agents · Onboarding · Customer Success | TypeScript · React · Next.js · Python · n8n",
   } as L,
 
-  // Resumo curto: abre o currículo e o "Sobre" do site.
+  // Resumo curto: abre o "Sobre" do site e alimenta a descrição das páginas
+  // (as duas primeiras frases viram a meta description).
   summary: {
-    pt: "Desenvolvedor Full Stack, bacharel em Ciência da Computação (UNIT, 2026). Construo aplicações web de ponta a ponta com TypeScript, React e Next.js, Node.js e Python no servidor e PostgreSQL (Supabase) no banco. Em 2026 levei à produção uma loja virtual completa para uma marca dos EUA, com Stripe, frete e painel administrativo, além de um painel de telemetria de frota e sites de clientes. Gosto de regra de negócio bem resolvida, segurança no banco e código que se prova com teste.",
-    en: "Full Stack Developer with a B.Sc. in Computer Science (UNIT, 2026). I build web applications end to end with TypeScript, React and Next.js, Node.js and Python on the server, and PostgreSQL (Supabase) for data. In 2026 I shipped a complete online store for a US brand, with Stripe, shipping and an admin panel, plus a fleet telemetry dashboard and client websites. I care about well-solved business rules, security at the database level and code that is proven by tests.",
+    pt: "Profissional de Customer Experience e desenvolvedor full stack, bacharel em Ciência da Computação (UNIT, 2026). Na JetSales, acompanho clientes de uma plataforma SaaS da implantação ao fim do ciclo de vida, com NPS, CSAT e SLA. Pela Araújo Software, construo aplicações web de ponta a ponta com TypeScript, React, Next.js, Python e PostgreSQL (Supabase): em 2026 levei à produção uma loja virtual completa para uma marca dos EUA, além de um painel de telemetria de frota e sites de clientes.",
+    en: "Customer Experience professional and full stack developer with a B.Sc. in Computer Science (UNIT, 2026). At JetSales, I follow customers of a SaaS platform from onboarding to the end of their lifecycle, tracking NPS, CSAT and SLA. Through Araújo Software, I build web applications end to end with TypeScript, React, Next.js, Python and PostgreSQL (Supabase): in 2026 I shipped a complete online store for a US brand, plus a fleet telemetry dashboard and client websites.",
   } as L,
 
   about: {
     pt: [
-      "Comecei no back-end com Python e Flask, numa API de ranking para as equipes de vendas de uma imobiliária. De lá para cá fui subindo a pilha: hoje entrego o produto inteiro, do modelo de dados no PostgreSQL à interface em React, passando por pagamento, autenticação e publicação.",
-      "Atendo clientes pela Araújo Software, a empresa que fundei em 2025. Isso me obrigou a aprender o que não aparece em tutorial: levantar requisito com quem não é técnico, decidir o que fica fora do escopo, publicar e continuar respondendo pelo que está no ar.",
-      "Em paralelo trabalho com Customer Experience numa empresa de SaaS: implanto, treino e acompanho clientes, e faço consultoria para melhorar a conversão nos processos deles. É de lá que vem o meu hábito de escrever software pensando em quem vai usar na segunda-feira de manhã.",
+      "Trabalho em duas frentes que se alimentam: Customer Experience numa plataforma SaaS e desenvolvimento de software pela Araújo Software, a empresa que fundei em 2025.",
+      "Na JetSales Brasil implanto, treino e acompanho clientes durante todo o ciclo de vida, e faço consultoria para melhorar a conversão nos processos deles. Comecei em Onboarding e fui promovido a Customer Experience em maio de 2026. É de lá que vem o meu hábito de escrever software pensando em quem vai usar na segunda-feira de manhã.",
+      "No desenvolvimento, comecei no back-end com Python e Flask e fui subindo a pilha: hoje entrego o produto inteiro, do modelo de dados no PostgreSQL à interface em React, passando por pagamento, autenticação e publicação. Atender clientes pela Araújo Software me obrigou a aprender o que não aparece em tutorial: levantar requisito com quem não é técnico, decidir o que fica fora do escopo, publicar e continuar respondendo pelo que está no ar.",
     ],
     en: [
-      "I started on the back end with Python and Flask, building a ranking API for a real estate company's sales teams. Since then I have moved up the stack: today I deliver the whole product, from the data model in PostgreSQL to the React interface, including payments, authentication and deployment.",
-      "I work with clients through Araújo Software, the company I founded in 2025. That forced me to learn what tutorials skip: gathering requirements from non-technical people, deciding what stays out of scope, shipping, and staying accountable for what is live.",
-      "In parallel I work in Customer Experience at a SaaS company: I onboard, train and follow customers, and advise them on improving conversion in their processes. That is where my habit of writing software for the person who will use it on Monday morning comes from.",
+      "I work on two fronts that feed each other: Customer Experience at a SaaS platform and software development through Araújo Software, the company I founded in 2025.",
+      "At JetSales Brasil I onboard, train and follow customers through their whole lifecycle, and advise them on improving conversion in their processes. I started in Onboarding and was promoted to Customer Experience in May 2026. That is where my habit of writing software for the person who will use it on Monday morning comes from.",
+      "On the development side, I started on the back end with Python and Flask and moved up the stack: today I deliver the whole product, from the data model in PostgreSQL to the React interface, including payments, authentication and deployment. Working with clients through Araújo Software forced me to learn what tutorials skip: gathering requirements from non-technical people, deciding what stays out of scope, shipping, and staying accountable for what is live.",
     ],
   } as Record<Lang, string[]>,
 };
@@ -53,6 +54,10 @@ export const profile = {
 export type SkillGroup = { label: L; items: string[] };
 
 export const skills: SkillGroup[] = [
+  {
+    label: { pt: "Cliente", en: "Customer" },
+    items: ["Customer Experience", "Customer Success", "Onboarding", "NPS", "CSAT", "SLA", "Chatbots"],
+  },
   { label: { pt: "Linguagens", en: "Languages" }, items: ["TypeScript", "JavaScript", "Python", "SQL"] },
   {
     label: { pt: "Front-end", en: "Front end" },
@@ -82,6 +87,12 @@ export const skills: SkillGroup[] = [
 
 // Linha de palavras-chave que os filtros de recrutadores e ATS procuram.
 export const keywords = [
+  "Customer Experience",
+  "Customer Success",
+  "Onboarding",
+  "NPS",
+  "CSAT",
+  "n8n",
   "TypeScript",
   "JavaScript",
   "React",
@@ -111,6 +122,28 @@ export type Job = {
 
 export const experience: Job[] = [
   {
+    company: "JetSales Brasil",
+    role: { pt: "Customer Experience", en: "Customer Experience" },
+    period: { pt: "fev. 2025 – atual", en: "Feb 2025 – present" },
+    place: { pt: "Aracaju, SE · híbrido", en: "Aracaju, Brazil · hybrid" },
+    bullets: {
+      pt: [
+        "Promovido de Assistente de Onboarding a Customer Experience em maio de 2026.",
+        "Acompanho cada cliente da implantação até o fim do ciclo de vida dele numa plataforma SaaS de atendimento e disparo de mensagens.",
+        "Conduzo calls de consultoria para apresentar ferramentas e estratégias que aumentem a conversão dentro dos processos do cliente.",
+        "Acompanho NPS, CSAT e SLA e configuro agentes de IA e chatbots de atendimento para os clientes.",
+        "Continuo implantando e treinando novos clientes e prestando suporte online no uso do produto.",
+      ],
+      en: [
+        "Promoted from Onboarding Assistant to Customer Experience in May 2026.",
+        "I follow each customer from onboarding through the end of their lifecycle on a SaaS customer service and messaging platform.",
+        "I run consulting calls to present tools and strategies that increase conversion within the customer's own processes.",
+        "I track NPS, CSAT and SLA and set up AI agents and customer service chatbots for customers.",
+        "I still onboard and train new customers and provide online product support.",
+      ],
+    },
+  },
+  {
     company: "Araújo Software",
     role: { pt: "Fundador e Desenvolvedor Full Stack", en: "Founder and Full Stack Developer" },
     period: { pt: "out. 2025 – atual", en: "Oct 2025 – present" },
@@ -134,26 +167,6 @@ export const experience: Job[] = [
       ],
     },
     stack: ["TypeScript", "Next.js", "React", "Node.js", "PostgreSQL", "Supabase", "Stripe", "Vitest", "Playwright"],
-  },
-  {
-    company: "JetSales Brasil",
-    role: { pt: "Customer Experience", en: "Customer Experience" },
-    period: { pt: "fev. 2025 – atual", en: "Feb 2025 – present" },
-    place: { pt: "Aracaju, SE · híbrido", en: "Aracaju, Brazil · hybrid" },
-    bullets: {
-      pt: [
-        "Promovido de Assistente de Onboarding a Customer Experience em maio de 2026.",
-        "Acompanho cada cliente da implantação até o fim do ciclo de vida dele numa plataforma SaaS de atendimento e disparo de mensagens.",
-        "Conduzo calls de consultoria para apresentar ferramentas e estratégias que aumentem a conversão dentro dos processos do cliente.",
-        "Continuo implantando e treinando novos clientes e prestando suporte online no uso do produto.",
-      ],
-      en: [
-        "Promoted from Onboarding Assistant to Customer Experience in May 2026.",
-        "I follow each customer from onboarding through the end of their lifecycle on a SaaS customer service and messaging platform.",
-        "I run consulting calls to present tools and strategies that increase conversion within the customer's own processes.",
-        "I still onboard and train new customers and provide online product support.",
-      ],
-    },
   },
   {
     company: "Cohab Premium Imobiliária",
